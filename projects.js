@@ -31,7 +31,9 @@ const portfolioProjects = [
     ],
     "subtitle": "Sauce & achaar concept",
     "description": "Take one “a” out of masala and it becomes masla, a problem. A concept for sauces and pickles, with the letters packed into the shape of a jar.",
-    "cover": "assets/covers/masla.webp"
+    "cover": "assets/covers/masla.webp",
+    "featured": "upper-right",
+    "tile": "assets/covers/masla-tile.webp"
   },
   {
     "title": "Balencia",
@@ -44,7 +46,6 @@ const portfolioProjects = [
     "behance": "https://www.behance.net/gallery/258174323/Balencia-Brand-Identity-App-Website",
     "cover": "assets/covers/258174323.webp",
     "fallback": "assets/balencia-cover.webp",
-    "featured": "upper-right",
     "subtitle": "Brand identity, app & website"
   },
   {
@@ -78,7 +79,6 @@ const portfolioProjects = [
     "behance": "https://www.behance.net/gallery/248893669/Xyric-AI-Powered-Decision-Intelligence",
     "cover": "assets/covers/248893669.webp",
     "fallback": "assets/xyric-cover.webp",
-    "featured": "lower-left",
     "subtitle": "AI brand identity"
   },
   {
@@ -90,7 +90,9 @@ const portfolioProjects = [
     ],
     "subtitle": "Coffee roastery concept",
     "description": "A concept for a Saudi coffee roastery named after the hoopoe. The bird’s crest becomes the strokes over the Arabic wordmark.",
-    "cover": "assets/covers/hudhud.webp"
+    "cover": "assets/covers/hudhud.webp",
+    "featured": "lower-left",
+    "tile": "assets/covers/hudhud-tile.webp"
   },
   {
     "id": "unpale",
