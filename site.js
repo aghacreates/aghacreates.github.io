@@ -63,7 +63,7 @@ gallery.append(...cards);
 for (const project of portfolioProjects.filter(project => project.featured)) {
   const tile = projectLink(project, `tile tile-${project.featured}`);
   tile.setAttribute('aria-label', `View ${project.title}`);
-  tile.append(artwork(project, 'tile-artwork', true));
+  tile.append(artwork(project.tile ? { ...project, cover: project.tile } : project, 'tile-artwork', true));
   tiles.append(tile);
 }
 

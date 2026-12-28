@@ -1,7 +1,29 @@
 'use strict';
 
 const id = new URLSearchParams(location.search).get('id');
-const projectIndex = portfolioProjects.findIndex(project => projectId(project) === id);
+const projectIndex = portfolioProjects.findIndex(project => projectId(project) === id || (id && project.replaces === id));
+
+// Short silent films from the local case studies. They play only while they are on screen.
+const filmObserver = new IntersectionObserver(entries => {
+  for (const { target, isIntersecting } of entries) {
+    if (isIntersecting) target.play().catch(() => {});
+    else target.pause();
+  }
+}, { threshold: 0.15 });
+
+function createFilm(src, width, height, project) {
+  const figure = document.createElement('figure');
+  const video = document.createElement('video');
+  Object.assign(video, { muted: true, loop: true, playsInline: true, preload: 'none', width, height });
+  video.poster = src.replace(/\.mp4$/, '.webp');
+  video.setAttribute('aria-label', `${project.title} — silent animation`);
+  video.src = src;
+  // Visitors who asked for less motion get the still image and a play button.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) video.controls = true;
+  else filmObserver.observe(video);
+  figure.append(video);
+  return figure;
+}
 
 function createPanel(src, width, height, project, index) {
   const figure = document.createElement('figure');
@@ -14,6 +36,7 @@ function createPanel(src, width, height, project, index) {
     image.height = height;
   }
   image.addEventListener('error', () => {
+    if (!project.behance) return figure.remove();
     const source = document.createElement('a');
     source.className = 'text-link';
     source.href = project.behance;
@@ -68,12 +91,14 @@ function showProject(project) {
   const description = document.querySelector('.case-description');
   description.textContent = project.description || '';
   description.hidden = !project.description;
-  document.querySelector('.case-source').href = project.behance;
+  const source = document.querySelector('.case-source');
+  if (project.behance) source.href = project.behance;
+  else source.hidden = true;
   const gallery = document.querySelector('.case-gallery');
   let imageIndex = 0;
   let motionIndex = 0;
 
-  for (const block of caseStudies[id] || []) {
+  for (const block of caseStudies[projectId(project)] || []) {
     if (block.text) {
       const paragraph = document.createElement('p');
       paragraph.className = 'case-text';
@@ -83,7 +108,9 @@ function showProject(project) {
       const row = document.createElement('div');
       row.className = block.images.length === 1 ? 'case-row' : 'case-row case-row-grid';
       row.style.setProperty('--columns', block.images.length);
-      for (const [src, width, height] of block.images) row.append(createPanel(src, width, height, project, imageIndex++));
+      for (const [src, width, height] of block.images) {
+        row.append(src.endsWith('.mp4') ? createFilm(src, width, height, project) : createPanel(src, width, height, project, imageIndex++));
+      }
       gallery.append(row);
     } else if (block.motion) {
       gallery.append(createMotion(block.motion, block.type, project, ++motionIndex, block.permalink));

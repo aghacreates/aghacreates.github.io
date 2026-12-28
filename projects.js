@@ -1,15 +1,65 @@
 // Edit this list to add, rename or reorder projects. See the README.
 const portfolioProjects = [
   {
+    "id": "jalebi-jameel",
+    "title": "Jalebi Jameel",
+    "category": "Branding",
+    "additionalCategories": [
+      "Packaging"
+    ],
+    "subtitle": "Sweet shop concept",
+    "description": "A concept for an Urdu sweet shop. The last letter of the name keeps going and curls into a jalebi.",
+    "cover": "assets/covers/jalebi-jameel.webp"
+  },
+  {
+    "id": "yawn-n-create",
+    "title": "Yawn’n Create",
+    "category": "Branding",
+    "additionalCategories": [
+      "Social media"
+    ],
+    "subtitle": "Studio identity & campaign",
+    "description": "The identity for my own studio in Lahore. A yawning mouth sits inside the name, and it opens wider on every poster, post and T-shirt.",
+    "cover": "assets/covers/yawn-n-create.webp"
+  },
+  {
+    "id": "masla",
+    "title": "Masla",
+    "category": "Packaging",
+    "additionalCategories": [
+      "Branding"
+    ],
+    "subtitle": "Sauce & achaar concept",
+    "description": "Take one “a” out of masala and it becomes masla, a problem. A concept for sauces and pickles, with the letters packed into the shape of a jar.",
+    "cover": "assets/covers/masla.webp"
+  },
+  {
     "title": "Balencia",
     "category": "Digital",
-    "additionalCategories": ["Branding"],
+    "additionalCategories": [
+      "Branding",
+      "Websites"
+    ],
     "description": "A wellbeing app brought to life through a visual identity, a cast of 3D characters, a website and an outdoor campaign.",
     "behance": "https://www.behance.net/gallery/258174323/Balencia-Brand-Identity-App-Website",
     "cover": "assets/covers/258174323.webp",
     "fallback": "assets/balencia-cover.webp",
     "featured": "upper-right",
     "subtitle": "Brand identity, app & website"
+  },
+  {
+    "id": "khan-kulfi",
+    "title": "Khan Kulfi",
+    "category": "Packaging",
+    "additionalCategories": [
+      "Branding"
+    ],
+    "subtitle": "Rebrand & packaging",
+    "description": "A second look at a brand I first designed as an ornate label. This time it borrows from the painted trucks of Pakistan: a horn, a rose, a peacock and one line, “Horn do, kulfi lo.”",
+    "cover": "assets/covers/khan-kulfi.webp",
+    "featured": "upper-left",
+    "tile": "assets/covers/khan-kulfi-tile.webp",
+    "replaces": "221017541"
   },
   {
     "title": "THICC",
@@ -32,9 +82,132 @@ const portfolioProjects = [
     "subtitle": "AI brand identity"
   },
   {
+    "id": "hudhud",
+    "title": "HUDHUD",
+    "category": "Branding",
+    "additionalCategories": [
+      "Packaging"
+    ],
+    "subtitle": "Coffee roastery concept",
+    "description": "A concept for a Saudi coffee roastery named after the hoopoe. The bird’s crest becomes the strokes over the Arabic wordmark.",
+    "cover": "assets/covers/hudhud.webp"
+  },
+  {
+    "id": "unpale",
+    "title": "Unpale",
+    "category": "Branding",
+    "additionalCategories": [
+      "Packaging"
+    ],
+    "subtitle": "Skincare concept",
+    "description": "A concept for skincare that isn’t about getting lighter. The range is measured by depth, from a face wash at 0.5 m to a night oil at 3 m.",
+    "cover": "assets/covers/unpale.webp"
+  },
+  {
+    "id": "lap-two",
+    "title": "Lap Two",
+    "category": "Branding",
+    "additionalCategories": [
+      "Campaigns"
+    ],
+    "subtitle": "Running brand concept",
+    "description": "A concept for a running brand about the lap nobody claps for. Every letter is drawn as three lanes of a track.",
+    "cover": "assets/covers/lap-two.webp"
+  },
+  {
+    "id": "yawn-n-create-website",
+    "title": "Yawn’n Create website",
+    "category": "Websites",
+    "additionalCategories": [
+      "Digital"
+    ],
+    "subtitle": "Studio website",
+    "description": "The studio’s website opens on a sleepy face. Scroll and he yawns, and the camera goes in through the mouth to the work.",
+    "cover": "assets/covers/yawn-n-create-website.webp"
+  },
+  {
+    "id": "balencia-website",
+    "title": "Balencia website",
+    "category": "Websites",
+    "additionalCategories": [
+      "Digital"
+    ],
+    "subtitle": "Website design & build",
+    "description": "The website for the wellbeing app Balencia, designed and built on desktop and phone.",
+    "cover": "assets/covers/balencia-website.webp"
+  },
+  {
+    "id": "drizzlo",
+    "title": "Drizzlo",
+    "category": "Websites",
+    "additionalCategories": [
+      "Digital"
+    ],
+    "subtitle": "Umbrella shop website concept",
+    "description": "A concept website for an umbrella shop where it rains on the page all day.",
+    "cover": "assets/covers/drizzlo.webp"
+  },
+  {
+    "id": "knottle",
+    "title": "Knottle",
+    "category": "Websites",
+    "additionalCategories": [
+      "Digital"
+    ],
+    "subtitle": "Climbing school website concept",
+    "description": "A concept website for a climbing school. Four ropes run down the page, become one and get tied.",
+    "cover": "assets/covers/knottle.webp"
+  },
+  {
+    "id": "archello",
+    "title": "Archello",
+    "category": "Websites",
+    "additionalCategories": [
+      "Digital"
+    ],
+    "subtitle": "River walks website concept",
+    "description": "A concept website for guided river walks, built around an engraved bridge with people crossing it.",
+    "cover": "assets/covers/archello.webp"
+  },
+  {
+    "id": "crumbly",
+    "title": "Crumbly",
+    "category": "Websites",
+    "additionalCategories": [
+      "Digital"
+    ],
+    "subtitle": "Bakery website concept",
+    "description": "A concept website for a bakery, where tomorrow’s bake ticks itself off the list.",
+    "cover": "assets/covers/crumbly.webp"
+  },
+  {
+    "id": "tilewerk",
+    "title": "Tilewerk",
+    "category": "Websites",
+    "additionalCategories": [
+      "Digital"
+    ],
+    "subtitle": "Handmade tiles website concept",
+    "description": "A concept website for a tile maker. The page lays itself, piece by piece.",
+    "cover": "assets/covers/tilewerk.webp"
+  },
+  {
+    "id": "grafito",
+    "title": "Grafito",
+    "category": "Websites",
+    "additionalCategories": [
+      "Digital"
+    ],
+    "subtitle": "Architecture studio website concept",
+    "description": "A concept website for a small architecture studio, where every drawing sketches itself.",
+    "cover": "assets/covers/grafito.webp"
+  },
+  {
     "title": "Breads & Cakes",
     "category": "Packaging",
-    "additionalCategories": ["Branding"],
+    "additionalCategories": [
+      "Branding"
+    ],
     "description": "Hand-lettering and illustrated bakers tie together the shopfront, pastry boxes, cups and menus.",
     "behance": "https://www.behance.net/gallery/235663723/Bakery-Branding",
     "cover": "assets/covers/235663723.webp",
@@ -44,7 +217,9 @@ const portfolioProjects = [
   {
     "title": "Millers",
     "category": "Packaging",
-    "additionalCategories": ["Branding"],
+    "additionalCategories": [
+      "Branding"
+    ],
     "description": "A nostalgic character and a pared-back graphic system for cans, bottles, multipacks and outdoor advertising.",
     "behance": "https://www.behance.net/gallery/199575317/Retro-Minimalist-Beer-Branding",
     "cover": "assets/covers/199575317.webp",
@@ -52,20 +227,11 @@ const portfolioProjects = [
     "subtitle": "Retro beer branding"
   },
   {
-    "title": "Khan Kulfi",
-    "category": "Packaging",
-    "additionalCategories": ["Branding"],
-    "description": "An ornate identity with hand-drawn roses and a colour system for pistachio, almond and sugar-free flavours.",
-    "behance": "https://www.behance.net/gallery/221017541/Khan-Kulfi-Brand-Identity-Packaging",
-    "cover": "assets/covers/221017541.webp",
-    "fallback": "assets/khan-kulfi-cover.webp",
-    "featured": "upper-left",
-    "subtitle": "Brand identity & packaging"
-  },
-  {
     "title": "Mocha Mania",
     "category": "Branding",
-    "additionalCategories": ["Packaging"],
+    "additionalCategories": [
+      "Packaging"
+    ],
     "description": "Retro lettering and a coffee-cup mascot for a coffee shop’s signage, interiors, menus and packaging.",
     "behance": "https://www.behance.net/gallery/201693991/Cofee-Shop-Branding",
     "cover": "assets/covers/201693991.webp",
@@ -75,7 +241,9 @@ const portfolioProjects = [
   {
     "title": "Potato Bliss",
     "category": "Packaging",
-    "additionalCategories": ["Branding"],
+    "additionalCategories": [
+      "Branding"
+    ],
     "description": "A mascot-led identity for a fries brand, designed to work on the food truck and across takeaway packaging.",
     "behance": "https://www.behance.net/gallery/199936249/Potato-Bliss-Branding",
     "cover": "assets/covers/199936249.webp",
@@ -135,7 +303,9 @@ const portfolioProjects = [
   {
     "title": "Nurpur & DairyPure",
     "category": "Packaging",
-    "additionalCategories": ["Branding"],
+    "additionalCategories": [
+      "Branding"
+    ],
     "subtitle": "Milk packaging redesign",
     "behance": "https://www.behance.net/gallery/201770797/Repackaging-Nurpur-and-DairyPure",
     "cover": "assets/covers/201770797.jpg"
@@ -213,21 +383,30 @@ const portfolioProjects = [
     "category": "Digital",
     "subtitle": "Website design",
     "behance": "https://www.behance.net/gallery/115237287/Minimalist-University-Education-Website",
-    "cover": "assets/covers/115237287.jpg"
+    "cover": "assets/covers/115237287.jpg",
+    "additionalCategories": [
+      "Websites"
+    ]
   },
   {
     "title": "Pets & Animals Website",
     "category": "Digital",
     "subtitle": "Advertising and business website",
     "behance": "https://www.behance.net/gallery/115231009/Pets-and-Animals-Advertising-Business-Website",
-    "cover": "assets/covers/115231009.jpg"
+    "cover": "assets/covers/115231009.jpg",
+    "additionalCategories": [
+      "Websites"
+    ]
   },
   {
     "title": "One-Page Portfolio",
     "category": "Digital",
     "subtitle": "Website design",
     "behance": "https://www.behance.net/gallery/106225685/One-Page-Portfolio-Design-",
-    "cover": "assets/covers/106225685.jpg"
+    "cover": "assets/covers/106225685.jpg",
+    "additionalCategories": [
+      "Websites"
+    ]
   },
   {
     "title": "Portrait Illustration",
@@ -278,7 +457,7 @@ const portfolioProjects = [
 ];
 
 function projectId(project) {
-  return project.behance.match(/^https:\/\/www\.behance\.net\/gallery\/(\d+)(?:\/|$)/)?.[1];
+  return project.id || project.behance.match(/^https:\/\/www\.behance\.net\/gallery\/(\d+)(?:\/|$)/)?.[1];
 }
 
 function projectHref(project) {
